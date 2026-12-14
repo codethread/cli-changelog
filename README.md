@@ -4,8 +4,6 @@ Shared changelog schemas, version selection, pagination, JSON Schema and text re
 
 The package exports `changelogVersionSchema`, `changelogCategorySchema`, `changelogChangeSchema`, `changelogReleaseSchema`, `changelogHistorySchema`, `changelogQuerySchema`, `changelogSchema`, `queryChangelog`, `renderChangelog` and `renderChangelogMarkdown`, plus the associated TypeScript types. Consumers own their history JSON, installed version, CLI options and output envelope.
 
-The repository lake selects Mail for direct agent messages, identity links, and automatic live delivery or session resumption within five minutes of a normal stop. Use `bl prime mail` for the messaging runbook.
-
 ## Consumption
 
 Install [@codethread/cli-changelog from npm](https://www.npmjs.com/package/@codethread/cli-changelog) and its Zod peer dependency:
@@ -18,7 +16,7 @@ Commit the consumer's Bun lockfile and install with `bun install --frozen-lockfi
 
 ## Development setup
 
-Install [mise](https://mise.jdx.dev), review this repository's `mise.toml`, trust it once, then run `mise run` from the repository root. The default task is also available as `mise run bootstrap`; it selects Bun 1.4.2, installs all root workspace dependencies from the frozen lockfile, and regenerates this repository's `CHANGELOG.md`. Re-running setup is safe. Run `bun run check` for formatting, linting, typechecking and tests.
+Install [mise](https://mise.jdx.dev), review this repository's `mise.toml`, trust it once, then run `mise run` from the repository root. The default task is also available as `mise run bootstrap`; it selects Bun 1.4.2, installs dependencies from the frozen lockfile, and regenerates this repository's `CHANGELOG.md`. Re-running setup is safe. Run `bun run check` for formatting, linting, typechecking and tests.
 
 ## Changelog
 
