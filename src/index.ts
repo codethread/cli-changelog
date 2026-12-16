@@ -146,10 +146,9 @@ export function queryChangelog(
 				page.filter((entry) => entry.version === release.version).flatMap((entry) => entry.changes),
 			),
 	);
-	const end = query.offset + page.length;
-	let nextOffset: number | undefined = undefined;
-	if (end < entries.length) {
-		nextOffset = end;
+	let nextOffset: number | undefined = query.offset + page.length;
+	if (!(nextOffset < entries.length)) {
+		nextOffset = undefined;
 	}
 	return {
 		ok: true,
